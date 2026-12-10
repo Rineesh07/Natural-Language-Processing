@@ -244,7 +244,7 @@ By combining TF-IDF Vectorization and Cosine Similarity, the system identifies s
 
 **Sunny Rineesh**
 
-- GitHub: [Sunny Rineesh](https://github.com/SunnyRineesh)
+- GitHub: [Sunny Rineesh](https://github.com/Rineesh07)
 
 ---
 
